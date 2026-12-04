@@ -9,13 +9,17 @@ El sistema desde la vista de coaches tendrá una opción para buscar oponentes p
 # Tecnologías utilizadas
 Frontend: React <br>
 Backend: Node.js <br>
+Lenguaje de programación: TypeScript (Frontend), Javascript (Backend) <br>
 Motor de base de datos: MySQL <br>
 
 # Instrucciones para ejecutar el proyecto
 
-Dirigirse a la carpeta "FrontEnd" e iniciar una terminal de cmd con dirección a esa carpeta e ingresar en la terminal "npm run dev", posteriormente,
-dirigirse a la carpeta "Backend" e iniciar otra terminal de cmd con dirección dentro de esa carpeta e ingresar en la terminal "node index.js" y se
-iniciará el proyecto en su totalidad.
+Requisitos: Docker Desktop
+
+- En caso de no tener Docker desktop, descargar Docker desktop desde la pagina oficial de docker y instalarlo con sus configuraciones recomendadas.
+- Descargar este repositorio, abrir la carpeta raíz del proyecto (Carpeta llamada "src"), a los archivos llamados .env.example que se encuentran en la carpeta raíz y en la carpeta backend cambiarle los nombres a solo ".env", es decir, eliminar el ".example" del nombre.
+- Abrir cmd en la carpeta raíz (Carpeta llamada "src") y copiar y ejecutar el siguiente codigo: docker compose up --build
+
 
 # Integrantes del proyecto
 
